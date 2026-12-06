@@ -265,7 +265,7 @@ export const CONTENT = {
   /* ── § 7 小组负责人 ─────────────────────────────────────────────────────
      { name, role, photo? } — photo optional, falls back to an initials avatar. */
   leadership: [
-    { name: '陈丽文', role: '组长', photo: '/committee_photo/liwen.jpeg' },
+    { name: '陈丽文', role: '组长', photo: '/PBCUM41执委照片/陈丽文.jpg' },
     { name: '欧抒恩', role: '副组长' },
   ],
 

@@ -110,7 +110,7 @@ export const CONTENT = {
      Phone numbers from the document are deliberately not published — contact
      routes through the form and the group's social accounts instead. */
   leadership: [
-    { name: '刘奕君', role: '华文班班长', photo: '/committee_photo/yijun.jpeg' },
+    { name: '刘奕君', role: '华文班班长', photo: '/PBCUM41执委照片/刘奕君.jpg' },
     { name: '黄依玲', role: '华文班副班长' },
   ],
 

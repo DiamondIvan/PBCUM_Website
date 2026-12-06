@@ -238,7 +238,7 @@ export const CONTENT = {
      text — contact routes through the group's social accounts, as on the other
      pages. Title confirmed as 团长, matching her card in the 执委会 section. */
   leadership: [
-    { name: '林筱萱', role: '升讯团团长', photo: '/committee_photo/xiaoxuan.jpeg' },
+    { name: '林筱萱', role: '升讯团团长', photo: '/PBCUM41执委照片/林筱萱.jpg' },
   ],
 
   /* ── § 8 加入我们 ──────────────────────────────────────────────────────

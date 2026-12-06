@@ -126,7 +126,7 @@ export const CONTENT = {
   /* ── § 7 小组负责人 ─────────────────────────────────────────────────────
      { name, role, photo? } — photo optional, falls back to an initials avatar. */
   leadership: [
-    { name: '符凌绮', role: '组长', photo: '/committee_photo/lingqi.jpeg' },
+    { name: '符凌绮', role: '组长', photo: '/PBCUM41执委照片/符凌绮.jpg' },
     { name: '秦恺浚', role: '负责人' },
   ],
 

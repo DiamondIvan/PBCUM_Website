@@ -142,7 +142,7 @@ export const CONTENT = {
   /* ── § 7 小组负责人 ────────────────────────────────────────────────── */
   leadership: [
     { name: '姚智祥', role: '创办人 · 导师与顾问', photo: '/xiangsheng/姚老师照片.jpg' },
-    { name: '林家修', role: '相声组组长', photo: '/committee_photo/jiashiu.jpeg' },
+    { name: '林家修', role: '相声组组长', photo: '/PBCUM41执委照片/林家修.jpg' },
   ],
 
   /* ── § 8 加入我们 ──────────────────────────────────────────────────── */

@@ -6,30 +6,31 @@ export const sectionData = {
    * Group leads are shown in the 七小组 order, not the order written here,
    * so they always line up with the group grid higher up the page.
    *
-   *   image      filename in public/committee_photo/
-   * Personal profile links require approval before publication.
+   *   image      public path to the member's portrait
+   *   instagram  member's Instagram profile URL
    * ──────────────────────────────────────────────────────────────────── */
   committee: [
-    { name: '刘善勤', role: '主席', image: 'sken.jpeg' },
-    { name: '方骏涛', role: '外务副主席', image: 'ivan.jpeg' },
-    { name: '彭凯铃', role: '内务副主席', image: 'kailing.jpeg' },
-    { name: '苏冠霖', role: '总秘书', image: 'guanlin.jpeg' },
-    { name: '陈彦德', role: '总财政', image: 'andy.jpeg' },
-    { name: '徐伟伦', role: '副总秘书', image: 'weilun.jpeg' },
-    { name: '温滢薪', role: '副总财政', image: 'yingxin.jpeg' },
+    { name: '刘善勤', role: '主席', image: '/PBCUM41执委照片/刘善勤.jpg', instagram: 'https://www.instagram.com/shanken09/' },
+    { name: '方骏涛', role: '外务副主席', image: '/PBCUM41执委照片/方骏涛.jpg', instagram: 'https://www.instagram.com/fong_ivan.jt/' },
+    { name: '彭凯铃', role: '内务副主席', image: '/PBCUM41执委照片/彭凯铃.JPG', instagram: 'https://www.instagram.com/kayleen.kling_/' },
+    { name: '苏冠霖', role: '总秘书', image: '/PBCUM41执委照片/苏冠霖.jpg', instagram: 'https://www.instagram.com/sohgl_31/' },
+    { name: '陈彦德', role: '总财政', image: '/PBCUM41执委照片/陈彦德.jpg', instagram: 'https://www.instagram.com/andychan.0111/' },
+    { name: '徐伟伦', role: '副总秘书', image: '/PBCUM41执委照片/徐伟伦.jpg', instagram: 'https://www.instagram.com/wl0804/' },
+    { name: '温滢薪', role: '副总财政', image: '/PBCUM41执委照片/温滢薪.jpg', instagram: 'https://www.instagram.com/yingxin_oon/' },
     {
-      name: '俞嘉希', role: '特别活动咨询委员', image: 'jiaxi.jpeg',
+      name: '俞嘉希', role: '特别活动咨询委员', image: '/PBCUM41执委照片/俞嘉希.jpg',
+      instagram: 'https://www.instagram.com/karheyyy/',
       advisesSpecialActivities: true,
       link: { section: 'activities', label: '五特活' },
     },
 
-    { name: '林家修', role: '相声组组长', image: 'jiashiu.jpeg', dept: 'dept-01' },
-    { name: '伍詠诗', role: '文化组组长', image: 'yongshi.jpeg', dept: 'dept-02' },
-    { name: '符凌绮', role: '辩论组组长', image: 'lingqi.jpeg', dept: 'dept-03' },
-    { name: '刘奕君', role: '华文班班长', image: 'yijun.jpeg', dept: 'dept-04' },
-    { name: '陈永进', role: '摇篮手坊长', image: 'yongjin.jpeg', dept: 'dept-05' },
-    { name: '林筱萱', role: '升讯团团长', image: 'xiaoxuan.jpeg', dept: 'dept-06' },
-    { name: '陈丽文', role: '社服组组长', image: 'liwen.jpeg', dept: 'dept-07' },
+    { name: '林家修', role: '相声组组长', image: '/PBCUM41执委照片/林家修.jpg', instagram: 'https://www.instagram.com/limjiashiu/', dept: 'dept-01' },
+    { name: '伍詠诗', role: '文化组组长', image: '/PBCUM41执委照片/伍詠诗.jpg', instagram: 'https://www.instagram.com/__its.alice/', dept: 'dept-02' },
+    { name: '符凌绮', role: '辩论组组长', image: '/PBCUM41执委照片/符凌绮.jpg', instagram: 'https://www.instagram.com/tyongjing/', dept: 'dept-03' },
+    { name: '刘奕君', role: '华文班班长', image: '/PBCUM41执委照片/刘奕君.jpg', instagram: 'https://www.instagram.com/lingyiiiii.1222/', dept: 'dept-04' },
+    { name: '陈永进', role: '摇篮手坊长', image: '/PBCUM41执委照片/陈永进.JPG', instagram: 'https://www.instagram.com/yijun0803/', dept: 'dept-05' },
+    { name: '林筱萱', role: '升讯团团长', image: '/PBCUM41执委照片/林筱萱.jpg', instagram: 'https://www.instagram.com/leiwennnn/', dept: 'dept-06' },
+    { name: '陈丽文', role: '社服组组长', image: '/PBCUM41执委照片/陈丽文.jpg', instagram: 'https://www.instagram.com/xiaoooxuannn06/', dept: 'dept-07' },
   ],
 
   /* ─── 相册 — homepage gallery ────────────────────────────────────────
