@@ -26,11 +26,11 @@ export const sectionData = {
 
     { name: '林家修', role: '相声组组长', image: '/PBCUM41执委照片/林家修.jpg', instagram: 'https://www.instagram.com/limjiashiu/', dept: 'dept-01' },
     { name: '伍詠诗', role: '文化组组长', image: '/PBCUM41执委照片/伍詠诗.jpg', instagram: 'https://www.instagram.com/__its.alice/', dept: 'dept-02' },
-    { name: '符凌绮', role: '辩论组组长', image: '/PBCUM41执委照片/符凌绮.jpg', instagram: 'https://www.instagram.com/tyongjing/', dept: 'dept-03' },
-    { name: '刘奕君', role: '华文班班长', image: '/PBCUM41执委照片/刘奕君.jpg', instagram: 'https://www.instagram.com/lingyiiiii.1222/', dept: 'dept-04' },
-    { name: '陈永进', role: '摇篮手坊长', image: '/PBCUM41执委照片/陈永进.JPG', instagram: 'https://www.instagram.com/yijun0803/', dept: 'dept-05' },
-    { name: '林筱萱', role: '升讯团团长', image: '/PBCUM41执委照片/林筱萱.jpg', instagram: 'https://www.instagram.com/leiwennnn/', dept: 'dept-06' },
-    { name: '陈丽文', role: '社服组组长', image: '/PBCUM41执委照片/陈丽文.jpg', instagram: 'https://www.instagram.com/xiaoooxuannn06/', dept: 'dept-07' },
+    { name: '符凌绮', role: '辩论组组长', image: '/PBCUM41执委照片/符凌绮.jpg', instagram: 'https://www.instagram.com/lingyiiiii.1222/', dept: 'dept-03' },
+    { name: '刘奕君', role: '华文班班长', image: '/PBCUM41执委照片/刘奕君.jpg', instagram: 'https://www.instagram.com/yijun0803/', dept: 'dept-04' },
+    { name: '陈永进', role: '摇篮手坊长', image: '/PBCUM41执委照片/陈永进.JPG', instagram: 'https://www.instagram.com/tyongjing/', dept: 'dept-05' },
+    { name: '林筱萱', role: '升讯团团长', image: '/PBCUM41执委照片/林筱萱.jpg', instagram: 'https://www.instagram.com/xiaoooxuannn06/', dept: 'dept-06' },
+    { name: '陈丽文', role: '社服组组长', image: '/PBCUM41执委照片/陈丽文.jpg', instagram: 'https://www.instagram.com/leiwennnn/', dept: 'dept-07' },
   ],
 
   /* ─── 相册 — homepage gallery ────────────────────────────────────────
