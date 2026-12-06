@@ -11,13 +11,11 @@
  * Gallery    — public/quanbian/gallery/    (10 photos: match shots + behind-the-scenes)
  * Highlights — public/quanbian/highlights/ (5 landmark edition photos)
  *
- * Sub-events (all held annually):
- *   1  全国大专辩论会      the main open competition
- *   2  全辩·中学冠军联赛  for secondary-school debate champions
- *   3  辩论海啸            open showcase / exhibition round
+ * Main competitions alternate biennially:
+ *   1  全国大专辩论会
+ *   2  全辩·中学冠军联赛
  *
- * Dates for 全辩21 are TBC — uncomment the date/endDate/location fields below
- * once confirmed; they will appear on the hero chips and the homepage calendar.
+ * Dates for the current cycle are TBC — add date/endDate/location when confirmed.
  */
 
 import { Trophy } from 'lucide-react';
@@ -29,35 +27,47 @@ export const CONTENT = {
      Kept here so the card and the page always say the same thing. */
   id: 'wute-04',
   slug: 'event-04',
-  teaser: '马来西亚历史最悠久的华语辩论赛，迈入第三十八年。',
+  teaser: '马来西亚历史最悠久的华语辩论赛，进入全辩二十一周期。',
   detail:
-    '全国大专辩论会（全辩）创立于 1988 年，是马来西亚首个全国性大专级别华语辩论比赛，' +
-    '今年踏入全辩 21，旗下设有全辩·中学冠军联赛与辩论海啸两项子活动。',
+    '全国大专辩论会（简称“全辩”）创办于 1988 年，是马来西亚迄今历史最悠久的华语辩论比赛。' +
+    '本年度进入全辩二十一周期，旗下两项主要赛事以两年为一届交替举办。',
   cta: '了解全辩',
   accentHex: '#1C2B4A', // PBCUM Navy — QBlogo is fully greyscale; brand fallback
-  title: '全国大专辩论会\n全辩 21',
+  title: '全国大专辩论会\n进入全辩二十一周期',
   eyebrow: '特活',
   logo: '/tehuo_logos/QBlogo.png',
   accent: 'from-[#1C2B4A] to-[#111B2E]',
+  heroImage: '/quanbian/gallery/赛事场地.jpeg',
   icon: Trophy,
-  hook: '立于前思，辩向新知',
 
   /* ── Date / location ───────────────────────────────────────────────
-     Uncomment and fill in once 全辩21's schedule is confirmed.
+     Uncomment and fill in once the current cycle's schedule is confirmed.
      ISO 'YYYY-MM-DD'; the homepage calendar picks them up automatically. */
   // date: '',
   // endDate: '',
   // location: '',
 
   /* ── § 活动简介 ─────────────────────────────────────────────────── */
-  edition: { title: '全辩 21', description: '本届主赛为全国大专辩论会。下方相册收录比赛现场与筹委工作照片，历届记录另列于精彩时刻。' },
-  intro:
-    '全国大专辩论会（简称"全辩"），是马来西亚首个全国性、年度举办的大专级别华语辩论比赛。' +
-    '自 1988 年创办以来，全辩为各地学生提供华语辩论与交流的机会。\n' +
-    '全辩旗下每年举办三项活动：全国大专辩论会（主赛）、全辩·中学冠军联赛，' +
-    '以及辩论海啸。三者共同构成全辩独树一格的赛事生态，' +
-    '为来自全国各地的辩论队伍提供切磋、交流与展演的舞台——' +
-    '无论是大专生还是中学生，都能在全辩找到属于自己的战场。',
+  introSections: [
+    {
+      title: '全辩简介',
+      content:
+        '全国大专辩论会（简称“全辩”），是马来西亚首个全国性、两年一度的大专级别华语辩论比赛。' +
+        '全辩自 1988 年创办以来，至今已迈入第 38 个年头，是马来西亚迄今历史最悠久的华语辩论比赛。' +
+        '全辩被誉为“国内辩坛最高荣誉赛事”，致力于打造马来西亚最高规格与水平的华语辩论赛事，' +
+        '为来自全国各地的学生提供思辨舞台与交流的机会。',
+    },
+    {
+      title: '全辩活动概况',
+      content:
+        '全辩旗下设有两大主要赛事，分别为「全国大专辩论会」以及「全辩 · 中学冠军联赛」。' +
+        '两项赛事均以两年为一届的形式交替举办，即一年举办一项辩论赛事。' +
+        '全辩为无数大专生以及中学生提供了观点切磋与思想交流的舞台，让青年学子有机会在辩论竞技中展现才华与拓展视野。' +
+        '与此同时，全辩亦期望通过辩论的力量，提升青年对社会时事的关心，培养思辨精神，' +
+        '并进一步推动大众对公共议题的关注与探讨。',
+    },
+  ],
+  galleryTitle: '第二十届全国大专辩论会精彩相册',
 
   /* ── § 精彩相册 ─────────────────────────────────────────────────── */
   gallery: [
@@ -95,16 +105,17 @@ export const CONTENT = {
     },
     {
       src: '/quanbian/gallery/双溪龙拉曼大学反方三辩.jpeg',
-      alt: '双溪龙拉曼大学反方三辩',
-      category: '赛事',
+      alt: '双溪龙拉曼大学反方三辩 - 小结',
+      category: '辩手特写',
+      modalObjectPosition: 'center 30%',
       tone: 'from-[#374151] to-[#111827]',
       span: '',
-      description: '双溪龙拉曼大学反方三辩在场上发表结辩陈词。',
+      description: '双溪龙拉曼大学反方三辩在场上发表小结陈词。',
     },
     {
       src: '/quanbian/gallery/多媒体大学（马六甲院校）正方二辩.jpeg',
       alt: '多媒体大学（马六甲院校）正方二辩',
-      category: '赛事',
+      category: '辩手特写',
       tone: 'from-[#374151] to-[#111827]',
       span: '',
       description: '多媒体大学（马六甲院校）正方二辩逐一拆解对方立论。',
@@ -152,25 +163,25 @@ export const CONTENT = {
       description:
         '第二十届全国大专辩论会是全辩历史上的重要里程碑，' +
         '来自全国各地的强队再度相聚，以辩论为名，以思辨为魂。',
-      detail: '全辩20，历史迈入新里程，赛事规模与影响力持续扩大。',
+      detail: '第二十届全国大专辩论会是赛事历史上的重要里程碑，规模与影响力持续扩大。',
     },
     {
       label: '第十九届全国大专辩论会',
-      caption: '全辩19，一场充满张力与交锋的年度盛会。',
+      caption: '第十九届全国大专辩论会，一场充满张力与交锋的盛会。',
       image: '/quanbian/highlights/第十九届全国大专辩论会.jpg',
       description:
         '第十九届全辩延续历届高水准，各院校辩论队在此一较高下，' +
         '以智慧与口才争夺冠军宝座。',
-      detail: '全辩19，延续精彩，每一场比赛都是对思维极限的挑战。',
+      detail: '第十九届全国大专辩论会延续精彩，每一场比赛都是对思维极限的挑战。',
     },
     {
-      label: '全辩二十推介礼暨表演赛',
-      caption: '以一场表演赛，正式揭开全辩20的序幕。',
+      label: '第二十届全国大专辩论会推介礼暨表演赛',
+      caption: '以一场表演赛，正式揭开第二十届全国大专辩论会的序幕。',
       image: '/quanbian/highlights/全辩二十推介里暨表演赛.jpg',
       description:
-        '全辩20推介礼暨表演赛是正式赛事的前哨，' +
+        '第二十届全国大专辩论会推介礼暨表演赛是正式赛事的前哨，' +
         '嘉宾与观众共同见证全辩新一届的正式启动。',
-      detail: '推介礼不只是仪式，更是全辩精神的宣示——立于前思，辩向新知。',
+      detail: '推介礼暨表演赛为第二十届赛事揭开序幕，展现当届赛事的筹备成果。',
     },
     {
       label: '第一届全辩·中学冠军联赛',
@@ -192,7 +203,7 @@ export const CONTENT = {
     },
   ],
 
-  closingLine: '三十八年，辩声不断。下一场，等你来战。',
+  closingLine: '三十八载，思潮激荡。下一场，等你来战！',
   ctaLabel: '查看活动日历',
   ctaHref: '/#calendar',
 };

@@ -42,12 +42,14 @@ export function IntroCard({ eyebrow, accent = '#A11217', children }) {
       </svg>
 
       <div className="relative">
-        <p
-          className="font-latin text-[11px] font-semibold uppercase tracking-widest3"
-          style={{ color: accent }}
-        >
-          {eyebrow}
-        </p>
+        {eyebrow && (
+          <p
+            className="font-latin text-[11px] font-semibold uppercase tracking-widest3"
+            style={{ color: accent }}
+          >
+            {eyebrow}
+          </p>
+        )}
         <div className="mt-4 max-w-3xl whitespace-pre-line text-base leading-[1.95] text-black/70 sm:text-lg">
           {children}
         </div>

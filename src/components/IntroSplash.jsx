@@ -284,7 +284,13 @@ export function IntroSplash({ onDone }) {
         draggable={false}
         style={logoStyle}
       />
-      <span className="pointer-events-none absolute inset-x-4 top-[calc(50%+86px)] z-20 text-center text-lg font-semibold text-ink sm:text-2xl">
+      <span
+        className="pointer-events-none absolute inset-x-4 top-[calc(50%+86px)] z-20 text-center text-lg font-semibold text-ink sm:text-2xl"
+        style={{
+          opacity: animating ? 0 : 1,
+          transition: `opacity ${Math.round(T.SLIDE_DUR * 0.75)}ms ${EASE}`,
+        }}
+      >
         马来亚大学华文学会
       </span>
     </div>
