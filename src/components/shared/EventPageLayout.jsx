@@ -94,6 +94,17 @@ export function EventPageLayout({ content }) {
       {/* ── Hero banner ─────────────────────────────────────────────── */}
       <section className="relative isolate overflow-hidden pt-24 sm:pt-28">
         <div className={`relative mx-4 overflow-hidden rounded-[36px] bg-gradient-to-br ${event.accent} sm:mx-6 lg:mx-8`}>
+          {event.heroImage && (
+            <>
+              <img
+                src={event.heroImage}
+                alt=""
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 h-full w-full object-cover"
+              />
+              <div className="pointer-events-none absolute inset-0 bg-black/50" />
+            </>
+          )}
           <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(255,255,255,0.18),transparent_44%)]" />
           <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_bottom_right,rgba(0,0,0,0.22),transparent_50%)]" />
 
@@ -182,11 +193,20 @@ export function EventPageLayout({ content }) {
         )}
 
         {/* ── Intro paragraph ──────────────────────────────────────── */}
-        {event.intro && (
+        {(event.intro || event.introSections?.length > 0) && (
           <Reveal delay={0.05}>
             <div className="mt-16 sm:mt-20">
-              <IntroCard eyebrow="活动概况" accent={event.accentHex}>
-                {event.intro}
+              <IntroCard eyebrow={event.introSections?.length ? undefined : '活动概况'} accent={event.accentHex}>
+                {event.introSections?.length ? (
+                  <div className="space-y-7">
+                    {event.introSections.map((section) => (
+                      <section key={section.title}>
+                        <h2 className="text-xl font-semibold text-ink sm:text-2xl">{section.title}</h2>
+                        <p className="mt-3 whitespace-pre-line">{section.content}</p>
+                      </section>
+                    ))}
+                  </div>
+                ) : event.intro}
               </IntroCard>
             </div>
           </Reveal>
@@ -217,7 +237,7 @@ export function EventPageLayout({ content }) {
             <div className="mt-16 sm:mt-20">
               <p className="font-latin text-[11px] font-semibold uppercase tracking-widest3 text-umred/68">精彩相册</p>
               <h2 className="mt-4 text-2xl font-semibold leading-tight tracking-[-0.04em] text-ink sm:text-3xl">
-                每一帧，都是故事。
+                {event.galleryTitle ?? '每一帧，都是故事。'}
               </h2>
               <div className="mt-8">
                 <GalleryLightbox items={gallery} />

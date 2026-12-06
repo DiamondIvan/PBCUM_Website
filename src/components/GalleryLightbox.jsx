@@ -42,15 +42,16 @@ export function ImageDetailModal({ item, onClose }) {
         animate={{ y: 0, opacity: 1, scale: 1 }}
         exit={{ y: 20, opacity: 0, scale: 0.98 }}
         transition={{ duration: 0.3, ease: 'easeOut' }}
-        className="relative max-h-[90vh] max-h-[90dvh] overflow-y-auto w-full max-w-4xl rounded-[28px] sm:rounded-[36px] border border-white/12 bg-white shadow-[0_30px_120px_rgba(0,0,0,0.38)]"
+        className="relative max-h-[90vh] supports-[height:100dvh]:max-h-[90dvh] overflow-y-auto w-full max-w-4xl rounded-[28px] sm:rounded-[36px] border border-white/12 bg-white shadow-[0_30px_120px_rgba(0,0,0,0.38)]"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="relative h-[32vh] h-[32dvh] overflow-hidden sm:h-[48vh] sm:h-[48dvh]">
+        <div className="relative h-[32vh] supports-[height:100dvh]:h-[32dvh] overflow-hidden sm:h-[48vh] sm:supports-[height:100dvh]:h-[48dvh]">
           {imageSrc ? (
             <img
               src={imageSrc}
               alt={title}
               className="h-full w-full object-cover"
+              style={item.modalObjectPosition ? { objectPosition: item.modalObjectPosition } : undefined}
             />
           ) : (
             <div className={`h-full bg-gradient-to-br ${tone}`} />
