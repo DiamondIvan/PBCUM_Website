@@ -96,22 +96,22 @@ export const CONTENT = {
      photo with. Captions are the activity name only — add a `description` to
      any entry to say more about that particular shot. */
   gallery: [
-    { src: '/xiangsheng/gallery/大相1.jpg',      alt: '大型相声观摩会（大相）', category: '大相', span: 'md:col-span-2 md:row-span-2' },
-    { src: '/xiangsheng/gallery/大相2.jpg',      alt: '大相演出现场',       category: '大相', span: '' },
-    { src: '/xiangsheng/gallery/大相3.jpg',      alt: '大相舞台',          category: '大相', span: '' },
-    { src: '/xiangsheng/gallery/小相1.jpg',      alt: '小型相声日（小相）',   category: '小相', span: 'md:row-span-2' },
-    { src: '/xiangsheng/gallery/小相2.jpg',      alt: '小相演出',          category: '小相', span: '' },
-    { src: '/xiangsheng/gallery/小相3.jpg',      alt: '小相现场',          category: '小相', span: '' },
-    { src: '/xiangsheng/gallery/小相4.jpg',      alt: '小相合影',          category: '小相', span: 'md:col-span-2' },
-    { src: '/xiangsheng/gallery/相声日1.jpg',     alt: '相声日',           category: '相声日', span: '' },
-    { src: '/xiangsheng/gallery/相声日2.jpg',     alt: '相声日演出',        category: '相声日', span: '' },
-    { src: '/xiangsheng/gallery/相声日3.jpg',     alt: '相声日现场',        category: '相声日', span: 'md:col-span-2' },
-    { src: '/xiangsheng/gallery/例常班1.jpg',     alt: '例常班',           category: '例常班', span: '' },
-    { src: '/xiangsheng/gallery/例常班2.jpg',     alt: '例常班练习',        category: '例常班', span: '' },
-    { src: '/xiangsheng/gallery/相声迎新夜1.jpg',  alt: '相声迎新夜',        category: '迎新', span: 'md:col-span-2' },
-    { src: '/xiangsheng/gallery/相声迎新夜2.jpg',  alt: '迎新夜演出',        category: '迎新', span: '' },
-    { src: '/xiangsheng/gallery/校内外演出.jpg',   alt: '校内外演出',        category: '演出', span: '' },
-    { src: '/xiangsheng/gallery/校内外演出2.jpg',  alt: '校外演出',          category: '演出', span: 'md:col-span-2' },
+    { src: '/xiangsheng/gallery/大相1.jpg', alt: '大型相声观摩会（大相）', category: '大相', span: 'md:col-span-2 md:row-span-2' },
+    { src: '/xiangsheng/gallery/大相2.jpg', alt: '大相演出现场', category: '大相', span: '' },
+    { src: '/xiangsheng/gallery/大相3.jpg', alt: '大相舞台', category: '大相', span: '' },
+    { src: '/xiangsheng/gallery/小相1.jpg', alt: '小型相声日（小相）', category: '小相', span: 'md:row-span-2' },
+    { src: '/xiangsheng/gallery/小相2.jpg', alt: '小相演出', category: '小相', span: '' },
+    { src: '/xiangsheng/gallery/小相3.jpg', alt: '小相现场', category: '小相', span: '' },
+    { src: '/xiangsheng/gallery/小相4.jpg', alt: '小相合影', category: '小相', span: 'md:col-span-2' },
+    { src: '/xiangsheng/gallery/相声日1.jpg', alt: '相声日', category: '相声日', span: '' },
+    { src: '/xiangsheng/gallery/相声日2.jpg', alt: '相声日演出', category: '相声日', span: '' },
+    { src: '/xiangsheng/gallery/相声日3.jpg', alt: '相声日现场', category: '相声日', span: 'md:col-span-2' },
+    { src: '/xiangsheng/gallery/例常班1.jpg', alt: '例常班', category: '例常班', span: '' },
+    { src: '/xiangsheng/gallery/例常班2.jpg', alt: '例常班练习', category: '例常班', span: '' },
+    { src: '/xiangsheng/gallery/相声迎新夜1.jpg', alt: '相声迎新夜', category: '迎新', span: 'md:col-span-2' },
+    { src: '/xiangsheng/gallery/相声迎新夜2.jpg', alt: '迎新夜演出', category: '迎新', span: '' },
+    { src: '/xiangsheng/gallery/校内外演出.jpg', alt: '校内外演出', category: '演出', span: '' },
+    { src: '/xiangsheng/gallery/校内外演出2.jpg', alt: '校外演出', category: '演出', span: 'md:col-span-2' },
   ],
 
   /* ── § 6c 历年精彩时刻 ──────────────────────────────────────────────────
@@ -120,8 +120,8 @@ export const CONTENT = {
      photo it belongs to. */
   moments: [
     { year: '1996', image: '/xiangsheng/highlights/1996年到霹雳巴里文打演出.jpg', label: '到霹雳巴里文打演出' },
-    { year: '1996', image: '/xiangsheng/highlights/1996年柔佛昔加挽讲演会.jpg',   label: '柔佛昔加挽讲演会' },
-    { year: '2003', image: '/xiangsheng/highlights/2003年信口开河说相声.jpg',     label: '信口开河说相声' },
+    { year: '1996', image: '/xiangsheng/highlights/1996年柔佛昔加挽讲演会.jpg', label: '柔佛昔加挽讲演会' },
+    { year: '2003', image: '/xiangsheng/highlights/2003年信口开河说相声.jpg', label: '信口开河说相声' },
     {
       year: '2010',
       image: '/xiangsheng/highlights/2010马大华文学会 25周年相声之夜专场 （梁丹亮小姐摄影及提供）.jpg',
@@ -129,8 +129,29 @@ export const CONTENT = {
       credit: '摄影及提供：梁丹亮小姐',
     },
     { year: '2014', image: '/xiangsheng/highlights/2014大型相声观摩会（大相）.jpg', label: '大型相声观摩会（大相）' },
-    { year: '2024', image: '/xiangsheng/highlights/2024年小型相声日（小相）.jpg',   label: '小型相声日（小相）' },
+    { year: '2024', image: '/xiangsheng/highlights/2024年小型相声日（小相）.jpg', label: '小型相声日（小相）' },
     { year: '2026', image: '/xiangsheng/highlights/2026大型相声观摩会（大相）.jpg', label: '大型相声观摩会（大相）' },
+  ],
+
+  /* ── § 6d 分组相册：例常班回顾 ───────────────────────────────────────────
+     Reuses DeptPageLayout's `photoSections` so this stays local to 相声组
+     without touching the shared layout or the homepage gallery strip. */
+  photoSections: [
+    {
+      eyebrow: '12月月度回顾',
+      title: '例常班',
+      description:
+        '26/27 学年第一学期 · 最后一场例常班\n相声组迎来了 26/27 学年第一学期的最后一场例常班。老师带大家学习了相声稿件的创作技巧与结构思路，为本学期的例常班画上了圆满的句号。',
+      photos: [
+        { src: '/xiangsheng/12月阅读回顾/大合照.jpg', alt: '例常班大合照', category: '例常班', span: 'md:col-span-2 md:row-span-2' },
+        { src: '/xiangsheng/12月阅读回顾/相声例常班is a wrap.jpg', alt: '贰陆/贰柒相声例常班白板', category: '例常班', span: 'md:row-span-2' },
+        { src: '/xiangsheng/12月阅读回顾/自拍照.jpg', alt: '例常班自拍合照', category: '例常班', span: 'md:row-span-2' },
+        { src: '/xiangsheng/12月阅读回顾/老师教课.jpg', alt: '老师授课', category: '例常班', span: '' },
+        { src: '/xiangsheng/12月阅读回顾/上课.jpg', alt: '课堂互动', category: '例常班', span: '' },
+        { src: '/xiangsheng/12月阅读回顾/学生听课.jpg', alt: '组员听课', category: '例常班', span: '' },
+        { src: '/xiangsheng/12月阅读回顾/相声组手势合照.jpg', alt: '相声组手势合照', category: '例常班', span: '' },
+      ],
+    },
   ],
 
   /* A date here puts the group itself on the calendar; a `date` on any
