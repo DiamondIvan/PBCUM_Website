@@ -139,7 +139,7 @@ export const CONTENT = {
   photoSections: [
     {
       eyebrow: '12月月度回顾',
-      title: '例常班',
+      title: '例常班1',
       description:
         '26/27 学年第一学期 · 最后一场例常班\n相声组迎来了 26/27 学年第一学期的最后一场例常班。老师带大家学习了相声稿件的创作技巧与结构思路，为本学期的例常班画上了圆满的句号。',
       photos: [
