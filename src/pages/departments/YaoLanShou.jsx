@@ -145,6 +145,23 @@ export const CONTENT = {
         { src: '/yaolanshou/特别邀请活动/摇篮手 x Photojam 特别邀请活动_.jpg', alt: '摇篮手 x Photojam 特别邀请活动', category: '特别邀请活动', span: '' },
       ],
     },
+    {
+      eyebrow: '12月月度回顾',
+      title: 'UM Central 街头表演',
+      description:
+        '2026 年 12 月 14 日至 15 日 · UM Central\n第 34 届摇篮手音乐创作坊于 2026 年 12 月 14 日至 15 日傍晚在 UM Central 举办街头表演。以开放、零距离的户外演出形式，让现场音乐走进师生的日常通勤时刻，既为校园音乐人提供展现自我的舞台，也为傍晚的校园增添了轻快的艺文气息。',
+      photos: [
+        { src: '/yaolanshou/12月月度回顾/04_首日演出团队合照.JPG', alt: '首日演出团队合照', category: '街头表演', span: 'md:col-span-2 md:row-span-2' },
+        { src: '/yaolanshou/12月月度回顾/05_晚间场吉他伴奏与演唱.JPG', alt: '晚间场吉他伴奏与演唱', category: '街头表演', span: 'md:row-span-2' },
+        { src: '/yaolanshou/12月月度回顾/01_乐队现场合奏.JPG', alt: '乐队现场合奏', category: '街头表演', span: 'md:col-span-2' },
+        { src: '/yaolanshou/12月月度回顾/02_户外弹唱与伴奏.JPG', alt: '户外弹唱与伴奏', category: '街头表演', span: '' },
+        { src: '/yaolanshou/12月月度回顾/06_次日演出团队合照.JPG', alt: '次日演出团队合照', category: '街头表演', span: 'md:col-span-2 md:row-span-2' },
+        { src: '/yaolanshou/12月月度回顾/03_晚间场演出.JPG', alt: '晚间场演出', category: '街头表演', span: '' },
+        { src: '/yaolanshou/12月月度回顾/07_现场演唱与键盘伴奏.JPG', alt: '现场演唱与键盘伴奏', category: '街头表演', span: '' },
+        { src: '/yaolanshou/12月月度回顾/08_双人演唱与键盘配合.JPG', alt: '双人演唱与键盘配合', category: '街头表演', span: '' },
+        { src: '/yaolanshou/12月月度回顾/09_晚间场演唱与键盘伴奏.JPG', alt: '晚间场演唱与键盘伴奏', category: '街头表演', span: 'md:col-span-2' },
+      ],
+    },
   ],
 
   /* ── § 7 小组负责人 ─────────────────────────────────────────────────────
