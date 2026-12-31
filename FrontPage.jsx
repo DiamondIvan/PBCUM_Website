@@ -20,6 +20,7 @@ import { Footer } from './src/components/Footer';
 import { Navbar } from './src/components/Navbar';
 import { WuteSection, QixiaozuSection } from './src/components/ProgramsGrid';
 import { EventCalendar } from './src/components/EventCalendar';
+import { ExternalVisitsSection } from './src/components/ExternalVisitsSection';
 
 const galleryAlbums = [
   {
@@ -563,6 +564,7 @@ function HomePage() {
         <AboutSection />
         <ActivitiesSection />
         <CommitteeSection />
+        <ExternalVisitsSection />
         <GallerySection />
         <CalendarSection />
         <TestimonialsSection />

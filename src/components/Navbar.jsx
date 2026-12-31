@@ -2,6 +2,7 @@ import { motion, useMotionValueEvent, useScroll } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
+import { hasExternalVisits } from '../data/externalVisits';
 import { MOTION } from './ui/animations';
 
 const navItems = [
@@ -9,6 +10,7 @@ const navItems = [
   { label: '五特活', id: 'activities' },
   { label: '七小组', id: 'groups' },
   { label: '执委会', id: 'committee' },
+  ...(hasExternalVisits ? [{ label: '外务有爱', id: 'external-visits' }] : []),
   { label: '相册', id: 'gallery' },
   { label: '活动日历', id: 'calendar' },
   { label: '联系我们', id: 'footer' },
