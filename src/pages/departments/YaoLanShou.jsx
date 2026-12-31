@@ -176,7 +176,7 @@ export const CONTENT = {
     '来吧，让我们一起将心中的旋律谱写成歌，让更多人听见属于你的声音。',
   ctaLabel: '报名加入摇篮手',
   ctaHref: 'https://www.instagram.com/pbcum_ylsmusic',
-  joinPoster: { src: '/yaolanshou/摇篮手招募海报.jpeg', alt: '摇篮手招募海报' },
+
   social: {
     facebook: 'https://www.facebook.com/yaolanshou',
     instagram: 'https://www.instagram.com/pbcum_ylsmusic',

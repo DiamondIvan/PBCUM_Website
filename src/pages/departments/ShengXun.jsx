@@ -231,6 +231,30 @@ export const CONTENT = {
         { src: '/shengxun/8-团委大合照/25-26届团委合照.jpg', alt: '25/26 届升讯团团委大合照', category: '团委', span: 'md:col-span-3 md:row-span-2' },
       ],
     },
+    {
+      eyebrow: '12月月度回顾',
+      title: '马大科系探索会 2.0',
+      description:
+        '《马大科系探索会 2.0》是一项由马来亚大学华文学会升学资讯团举办的升学资讯分享活动，邀请来自马来亚大学不同科系的在读学长姐，分享各自的学习经历、科系特色、课程内容及校园生活，让参与者能够更全面地认识不同科系。活动旨在为中学生、中六生及大学预科班学生提供升学参考，帮助他们进一步了解自身兴趣与未来升学方向，从而在选择大学科系时作出更适合自己的决定。',
+      photos: [ // 18 cells / 6 rows
+        { src: '/shengxun/12月月度回顾/分享环节Day 1.jpeg',     alt: '分享环节 Day 1',        category: 'Day 1', span: '' },
+        { src: '/shengxun/12月月度回顾/提问环节Day 1.jpeg',     alt: '提问环节 Day 1',        category: 'Day 1', span: '' },
+        { src: '/shengxun/12月月度回顾/学院介绍Day 2.jpeg',     alt: '学院介绍 Day 2',        category: 'Day 2', span: '' },
+        { src: '/shengxun/12月月度回顾/合照Day 2.jpeg',         alt: '探索会大合照 Day 2',    category: 'Day 2', span: 'md:col-span-2' },
+        { src: '/shengxun/12月月度回顾/分享环节Day 2.jpeg',     alt: '分享环节 Day 2',        category: 'Day 2', span: '' },
+        { src: '/shengxun/12月月度回顾/分享环节Day 2 (2).jpeg', alt: '分享环节 Day 2（二）',  category: 'Day 2', span: '' },
+        { src: '/shengxun/12月月度回顾/分享环节Day 2 (3).jpeg', alt: '分享环节 Day 2（三）',  category: 'Day 2', span: '' },
+        { src: '/shengxun/12月月度回顾/提问环节Day 2.jpeg',     alt: '提问环节 Day 2',        category: 'Day 2', span: '' },
+        { src: '/shengxun/12月月度回顾/合照Day 3.jpeg',         alt: '探索会大合照 Day 3',    category: 'Day 3', span: 'md:col-span-2' },
+        { src: '/shengxun/12月月度回顾/分享环节Day 3.jpeg',     alt: '分享环节 Day 3',        category: 'Day 3', span: '' },
+        { src: '/shengxun/12月月度回顾/分享环节Day 3 (2).jpeg', alt: '分享环节 Day 3（二）',  category: 'Day 3', span: '' },
+        { src: '/shengxun/12月月度回顾/分享环节Day 3 (3).jpeg', alt: '分享环节 Day 3（三）',  category: 'Day 3', span: '' },
+        { src: '/shengxun/12月月度回顾/合照Day 4.jpeg',         alt: '探索会大合照 Day 4',    category: 'Day 4', span: '' },
+        { src: '/shengxun/12月月度回顾/分享环节Day 4.jpeg',     alt: '分享环节 Day 4',        category: 'Day 4', span: '' },
+        { src: '/shengxun/12月月度回顾/分享环节Day 4 (2).jpeg', alt: '分享环节 Day 4（二）',  category: 'Day 4', span: '' },
+        { src: '/shengxun/12月月度回顾/提问环节Day 4.jpeg',     alt: '提问环节 Day 4',        category: 'Day 4', span: '' },
+      ],
+    },
   ],
 
   /* ── § 7 小组负责人 ────────────────────────────────────────────────────
