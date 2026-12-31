@@ -100,6 +100,21 @@ export const CONTENT = {
     { image: '/huawenban/highlights/班委照.jpg',   label: '班委合照' },
   ],
 
+  /* ── § 6d 分组相册：12月月度回顾 ───────────────────────────────────────── */
+  photoSections: [
+    {
+      eyebrow: '12月月度回顾',
+      title: '第一次线下大课 · 冬至',
+      description:
+        '华文班例常班第一次线下大课以冬至为主题。由于活动临近冬至，因此课程内容围绕冬至文化与传统习俗展开，并特别准备了汤圆供学员品尝，让学员在学习华文的同时，也能进一步认识和体验中华传统节日文化。',
+      photos: [ // 3 cells / 1 row
+        { src: '/huawenban/12月月度回顾/班委合照.jpg', alt: '班委合照', category: '冬至大课', span: '' },
+        { src: '/huawenban/12月月度回顾/上课.jpg',     alt: '冬至主题课堂', category: '冬至大课', span: '' },
+        { src: '/huawenban/12月月度回顾/手工环节.jpg', alt: '手工环节', category: '冬至大课', span: '' },
+      ],
+    },
+  ],
+
   /* A date here puts the group itself on the calendar; a `date` on any
      entry in activities[] above puts that one activity there instead.
      ISO 'YYYY-MM-DD', optional endDate, both omitted while unknown. */

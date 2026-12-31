@@ -171,6 +171,39 @@ export const CONTENT = {
         { src: '/wenhuazu/华光艺影嘉年华/筹委大合照.jpg',   alt: '筹委大合照',             category: '筹委',   span: '' },
       ],
     },
+    {
+      eyebrow: '12月月度回顾',
+      title: '例常班收官 · 《流光筑韵》文艺汇演',
+      description:
+        '随着 12 月的到来，本学期的例常班已正式告一段落。回顾过去数周，大家在书法、水墨画与篆刻的研习中感受传统文化的温度，也为每一次相聚留下了珍贵的记录。\n' +
+        '与此同时，文化组年度重头戏——《流光筑韵》文艺汇演也顺利进行并圆满收官。从构思策划、场地与流程统筹，到彩排走位与正式演出，每一个细节都凝聚了全体筹委、表演团体与工作人员的心血。感谢大家一路以来的信任、配合与付出，也感谢每一位拨冗出席的观众，让这场文化之夜格外完整。\n' +
+        '这一学期的篇章暂时合上，感谢有你们同行。期待下学期再聚，继续传承与演绎属于我们的文化之美！',
+      photos: [ // 30 cells / 10 rows
+        { src: '/wenhuazu/12月月度回顾/全体合照.JPG',       alt: '全体合照',       category: '文艺汇演', span: 'md:col-span-2 md:row-span-2' },
+        { src: '/wenhuazu/12月月度回顾/开幕仪式.JPG',       alt: '开幕仪式',       category: '文艺汇演', span: 'md:col-span-2' },
+        { src: '/wenhuazu/12月月度回顾/文化组手势.JPG',     alt: '文化组手势合照', category: '文化组',   span: '' },
+        { src: '/wenhuazu/12月月度回顾/筹委合照.JPG',       alt: '筹委合照',       category: '文艺汇演', span: 'md:col-span-2 md:row-span-2' },
+        { src: '/wenhuazu/12月月度回顾/24节令鼓.JPG',       alt: '二十四节令鼓',   category: '演出',     span: '' },
+        { src: '/wenhuazu/12月月度回顾/华乐.JPG',           alt: '华乐演出',       category: '演出',     span: '' },
+        { src: '/wenhuazu/12月月度回顾/摇篮手.JPG',         alt: '摇篮手演出',     category: '演出',     span: '' },
+        { src: '/wenhuazu/12月月度回顾/相声.JPG',           alt: '相声演出',       category: '演出',     span: '' },
+        { src: '/wenhuazu/12月月度回顾/武术表演1.JPG',      alt: '武术表演',       category: '演出',     span: '' },
+        { src: '/wenhuazu/12月月度回顾/武术表演2.JPG',      alt: '武术表演（二）', category: '演出',     span: '' },
+        { src: '/wenhuazu/12月月度回顾/武术表演3.JPG',      alt: '武术表演（三）', category: '演出',     span: '' },
+        { src: '/wenhuazu/12月月度回顾/互动环节.JPG',       alt: '互动环节',       category: '文艺汇演', span: '' },
+        { src: '/wenhuazu/12月月度回顾/互动摊位.JPG',       alt: '互动摊位',       category: '摊位',     span: '' },
+        { src: '/wenhuazu/12月月度回顾/互动摊位作品.JPG',   alt: '互动摊位作品',   category: '摊位',     span: '' },
+        { src: '/wenhuazu/12月月度回顾/赞助商摊位.JPG',     alt: '赞助商摊位',     category: '摊位',     span: '' },
+        { src: '/wenhuazu/12月月度回顾/书法老师指导.JPG',   alt: '书法老师指导',   category: '书法班',   span: '' },
+        { src: '/wenhuazu/12月月度回顾/书法练习.JPG',       alt: '书法练习',       category: '书法班',   span: '' },
+        { src: '/wenhuazu/12月月度回顾/水墨画老师指导.JPG', alt: '水墨画老师指导', category: '水墨画班', span: '' },
+        { src: '/wenhuazu/12月月度回顾/学生作画中.JPG',     alt: '学生作画中',     category: '水墨画班', span: '' },
+        { src: '/wenhuazu/12月月度回顾/学生作品.JPG',       alt: '学生作品',       category: '水墨画班', span: '' },
+        { src: '/wenhuazu/12月月度回顾/篆刻老师示范.JPG',   alt: '篆刻老师示范',   category: '篆刻班',   span: '' },
+        { src: '/wenhuazu/12月月度回顾/篆刻老师指导.JPG',   alt: '篆刻老师指导',   category: '篆刻班',   span: '' },
+        { src: '/wenhuazu/12月月度回顾/学生练习.JPG',       alt: '学生练习',       category: '例常班',   span: '' },
+      ],
+    },
   ],
 
   /* A date here puts the group itself on the calendar; a `date` on any

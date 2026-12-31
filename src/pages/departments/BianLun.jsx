@@ -77,17 +77,17 @@ export const CONTENT = {
     {
       name: '迎新夜',
       description: '迎接新学员认识辩论组，透过新生擂台赛与表演赛感受辩论的魅力。',
-      image: '/bianlunzu/gallery/迎新夜 全体大合照.jpg',
+      image: '/bianlunzu/12月月度回顾/gallery/迎新夜 全体大合照.jpg',
     },
     {
       name: '校内辩',
       description: '校内辩论赛事，让组员在实战中磨练辩才、累积赛场经验。',
-      image: '/bianlunzu/gallery/校内辩.jpg',
+      image: '/bianlunzu/12月月度回顾/gallery/校内辩.jpg',
     },
     {
       name: '辩论班',
       description: '系统性的辩论训练课程，从基础说起，带领新手一步步掌握辩论技巧。',
-      image: '/bianlunzu/gallery/辩论班.jpg',
+      image: '/bianlunzu/12月月度回顾/gallery/辩论班.jpg',
     },
   ],
 
@@ -100,14 +100,14 @@ export const CONTENT = {
   /* ── § 6b 精彩相册 ──────────────────────────────────────────────────────
      Grouped by activity, so the album mirrors the 常年活动 list above. */
   gallery: [
-    { src: '/bianlunzu/gallery/迎新夜 全体大合照.jpg', alt: '迎新夜全体大合照', category: '迎新夜', span: 'md:col-span-2 md:row-span-2' },
-    { src: '/bianlunzu/gallery/迎新夜 新生擂台赛.jpg', alt: '迎新夜新生擂台赛', category: '迎新夜', span: 'md:row-span-2' },
-    { src: '/bianlunzu/gallery/迎新夜 表演赛.jpg', alt: '迎新夜表演赛', category: '迎新夜', span: '' },
-    { src: '/bianlunzu/gallery/校内辩.jpg', alt: '校内辩', category: '校内辩', span: '' },
-    { src: '/bianlunzu/gallery/校内辩(1).jpg', alt: '校内辩赛场', category: '校内辩', span: 'md:col-span-2' },
-    { src: '/bianlunzu/gallery/校内辩(2).jpg', alt: '校内辩现场', category: '校内辩', span: '' },
+    { src: '/bianlunzu/12月月度回顾/gallery/迎新夜 全体大合照.jpg', alt: '迎新夜全体大合照', category: '迎新夜', span: 'md:col-span-2 md:row-span-2' },
+    { src: '/bianlunzu/12月月度回顾/gallery/迎新夜 新生擂台赛.jpg', alt: '迎新夜新生擂台赛', category: '迎新夜', span: 'md:row-span-2' },
+    { src: '/bianlunzu/12月月度回顾/gallery/迎新夜 表演赛.jpg', alt: '迎新夜表演赛', category: '迎新夜', span: '' },
+    { src: '/bianlunzu/12月月度回顾/gallery/校内辩.jpg', alt: '校内辩', category: '校内辩', span: '' },
+    { src: '/bianlunzu/12月月度回顾/gallery/校内辩(1).jpg', alt: '校内辩赛场', category: '校内辩', span: 'md:col-span-2' },
+    { src: '/bianlunzu/12月月度回顾/gallery/校内辩(2).jpg', alt: '校内辩现场', category: '校内辩', span: '' },
     { src: '/bianlunzu/highlights/校内辩 颁奖仪式.jpg', alt: '校内辩颁奖仪式', category: '校内辩', span: '' },
-    { src: '/bianlunzu/gallery/辩论班.jpg', alt: '辩论班', category: '辩论班', span: 'md:col-span-2' },
+    { src: '/bianlunzu/12月月度回顾/gallery/辩论班.jpg', alt: '辩论班', category: '辩论班', span: 'md:col-span-2' },
   ],
 
   /* ── § 6c 精彩时刻 ──────────────────────────────────────────────────────
@@ -123,6 +123,23 @@ export const CONTENT = {
     { image: '/bianlunzu/highlights/艺华辩.jpg', label: '艺华辩' },
   ],
 
+  /* ── § 6d 分组相册：12月月度回顾 ───────────────────────────────────────── */
+  photoSections: [
+    {
+      eyebrow: '12月月度回顾',
+      title: '马大校内华语辩论赛',
+      description:
+        '日期：12（初赛）& 13/12（半决赛 & 决赛）｜地点：WISMA R&D｜参与人数：总共 12 支队伍，28 位辩手\n' +
+        '马来亚大学校内华语辩论赛（简称“校内辩”）是马大华文学会辩论组一年一度的赛事。旨在为马大在籍学生提供一个思想交流与语言竞技的平台，培养大学生的批判性思维、逻辑分析能力、临场应变能力及团队合作精神。\n' +
+        '校内辩不仅注重比赛的竞技性，更以面向全校各学院、各年级学生开放的方式，鼓励对辩论感兴趣的同学积极参与。希望以此延续马来亚大学辩论队的辉煌。',
+      photos: [ // 3 cells / 1 row
+        { src: '/bianlunzu/12月月度回顾/gallery/校内辩.jpg',    alt: '马大校内华语辩论赛',       category: '校内辩', span: '' },
+        { src: '/bianlunzu/12月月度回顾/gallery/校内辩(1).jpg', alt: '马大校内华语辩论赛（二）', category: '校内辩', span: '' },
+        { src: '/bianlunzu/12月月度回顾/gallery/校内辩(2).jpg', alt: '马大校内华语辩论赛（三）', category: '校内辩', span: '' },
+      ],
+    },
+  ],
+
   /* ── § 7 小组负责人 ─────────────────────────────────────────────────────
      { name, role, photo? } — photo optional, falls back to an initials avatar. */
   leadership: [
@@ -136,7 +153,7 @@ export const CONTENT = {
     '可透过 Instagram 私讯，或直接联系组长了解详情。',
   ctaLabel: '联系组长报名',
   ctaHref: 'https://wa.me/60198293161', // 组长符凌绮 — 019-829 3161；副：秦恺浚 011-5500 6930
-  joinPoster: { src: '/bianlunzu/gallery/招募海报.jpg', alt: '辩论组招募海报' },
+  joinPoster: { src: '/bianlunzu/12月月度回顾/gallery/招募海报.jpg', alt: '辩论组招募海报' },
   social: {
     // facebook: '',   // TODO: paste the real Facebook page URL for 马大辩论队 —
     //                  // a page's display name doesn't reliably map to its URL,

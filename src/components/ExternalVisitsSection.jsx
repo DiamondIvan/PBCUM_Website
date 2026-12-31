@@ -1,10 +1,10 @@
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import {
-  ArrowUpRight,
   CalendarDays,
   ChevronLeft,
   ChevronRight,
-  Images,
+  Expand,
+  Play,
   X,
 } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
@@ -37,7 +37,9 @@ const modalVariants = {
   },
 };
 
-function VisitAlbumModal({ visit, initialIndex = 0, onClose }) {
+const isVideo = (src) => typeof src === 'string' && /\.(mp4|webm|mov)$/i.test(src);
+
+function VisitMediaModal({ visit, initialIndex = 0, onClose }) {
   const dialogRef = useRef(null);
   const closeRef = useRef(null);
   const [index, setIndex] = useState(initialIndex);
@@ -90,10 +92,8 @@ function VisitAlbumModal({ visit, initialIndex = 0, onClose }) {
         className="relative flex max-h-[90vh] w-full max-w-5xl flex-col overflow-hidden rounded-[28px] border border-white/15 bg-white shadow-[0_30px_120px_rgba(0,0,0,0.38)] supports-[height:100dvh]:max-h-[90dvh] sm:rounded-[36px]"
         onClick={(e) => e.stopPropagation()}
       >
-        {/* Brand top bar matching modals/calendar */}
         <div className="h-1.5 w-full flex-shrink-0 bg-umred" />
 
-        {/* Header */}
         <div className="flex flex-shrink-0 items-start justify-between gap-4 border-b border-black/[0.06] px-5 py-4 sm:px-7 sm:py-5">
           <div className="min-w-0">
             <p className="font-latin text-[11px] font-semibold uppercase tracking-widest2 text-umred">
@@ -127,19 +127,33 @@ function VisitAlbumModal({ visit, initialIndex = 0, onClose }) {
           </div>
         </div>
 
-        {/* Photo stage — object-contain keeps portrait & landscape group shots uncropped */}
         <div className="relative flex min-h-[260px] flex-1 items-center justify-center overflow-hidden bg-[#141414] sm:min-h-[380px]">
           <AnimatePresence mode="wait" initial={false}>
-            <motion.img
-              key={current.src}
-              src={current.src}
-              alt={current.alt || `${visit.university} ${visit.eventName}`}
-              initial={{ opacity: 0, scale: reduced ? 1 : 0.985 }}
-              animate={{ opacity: 1, scale: 1 }}
-              exit={{ opacity: 0, scale: reduced ? 1 : 0.985 }}
-              transition={{ duration: reduced ? 0 : 0.2 }}
-              className="max-h-[55vh] w-full object-contain supports-[height:100dvh]:max-h-[55dvh] sm:max-h-[60vh] sm:supports-[height:100dvh]:max-h-[60dvh]"
-            />
+            {isVideo(current.src) ? (
+              <motion.video
+                key={current.src}
+                src={current.src}
+                controls
+                autoPlay
+                playsInline
+                initial={{ opacity: 0, scale: reduced ? 1 : 0.985 }}
+                animate={{ opacity: 1, scale: 1 }}
+                exit={{ opacity: 0, scale: reduced ? 1 : 0.985 }}
+                transition={{ duration: reduced ? 0 : 0.2 }}
+                className="max-h-[55vh] w-full object-contain supports-[height:100dvh]:max-h-[55dvh] sm:max-h-[60vh] sm:supports-[height:100dvh]:max-h-[60dvh]"
+              />
+            ) : (
+              <motion.img
+                key={current.src}
+                src={current.src}
+                alt={current.alt || `${visit.university} ${visit.eventName}`}
+                initial={{ opacity: 0, scale: reduced ? 1 : 0.985 }}
+                animate={{ opacity: 1, scale: 1 }}
+                exit={{ opacity: 0, scale: reduced ? 1 : 0.985 }}
+                transition={{ duration: reduced ? 0 : 0.2 }}
+                className="max-h-[55vh] w-full object-contain supports-[height:100dvh]:max-h-[55dvh] sm:max-h-[60vh] sm:supports-[height:100dvh]:max-h-[60dvh]"
+              />
+            )}
           </AnimatePresence>
 
           {total > 1 && (
@@ -164,7 +178,6 @@ function VisitAlbumModal({ visit, initialIndex = 0, onClose }) {
           )}
         </div>
 
-        {/* Footer caption + thumbnail selector */}
         <div className="flex-shrink-0 border-t border-black/[0.06] bg-white px-5 py-4 sm:px-7">
           <p className="text-sm font-medium text-ink">
             {current.alt || visit.eventName}
@@ -174,35 +187,6 @@ function VisitAlbumModal({ visit, initialIndex = 0, onClose }) {
               {current.caption || visit.caption}
             </p>
           )}
-          {total > 1 && (
-            <div className="mt-3 flex gap-2 overflow-x-auto pb-1 [scrollbar-width:thin]">
-              {photos.map((photo, thumbIdx) => {
-                const active = thumbIdx === index;
-                return (
-                  <button
-                    key={`${photo.src}-${thumbIdx}`}
-                    type="button"
-                    onClick={() => setIndex(thumbIdx)}
-                    aria-label={`查看第 ${thumbIdx + 1} 张照片：${photo.alt || visit.eventName}`}
-                    aria-current={active ? 'true' : undefined}
-                    className={`relative h-14 w-14 flex-shrink-0 overflow-hidden rounded-xl border-2 transition sm:h-16 sm:w-16 ${
-                      active
-                        ? 'border-umred ring-2 ring-umred/20'
-                        : 'border-transparent opacity-65 hover:opacity-100'
-                    }`}
-                  >
-                    <img
-                      src={photo.src}
-                      alt=""
-                      loading="lazy"
-                      decoding="async"
-                      className="h-full w-full object-cover"
-                    />
-                  </button>
-                );
-              })}
-            </div>
-          )}
         </div>
       </motion.div>
     </motion.div>,
@@ -210,110 +194,98 @@ function VisitAlbumModal({ visit, initialIndex = 0, onClose }) {
   );
 }
 
-function VisitCard({ visit, index, onOpen }) {
-  const reduced = useReducedMotion();
+function VisitSection({ visit, onOpenPhoto }) {
   const dateLabel = formatVisitDate(visit.date);
-  const photoCount = visit.photos.length;
 
   return (
-    <motion.button
-      type="button"
-      initial={{ opacity: 0, y: reduced ? 0 : 22 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.2 }}
-      transition={{
-        duration: reduced ? 0 : 0.6,
-        delay: reduced ? 0 : Math.min(index * 0.08, 0.24),
-        ease: easing,
-      }}
-      onClick={(e) => {
-        // Ensure browsers like Safari record the clicked card as activeElement
-        // so useModalInteraction restores focus to this exact card on close.
-        e.currentTarget.focus({ preventScroll: true });
-        onOpen(visit);
-      }}
-      aria-label={`打开相册：${visit.university} ${visit.eventName}（${photoCount} 张照片）`}
-      className="group relative flex h-full w-full flex-col overflow-hidden rounded-[28px] border border-black/[0.06] bg-white text-left shadow-soft outline-none transition-[transform,box-shadow] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-[6px] hover:shadow-card-hover focus-visible:ring-2 focus-visible:ring-umred focus-visible:ring-offset-2"
-    >
-      {/* Subtle top brand bar matching ProgramCard */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-0 z-10 h-[5px] bg-umred"
-      />
-
-      {/* Cover photo */}
-      <div className="relative aspect-[4/3] w-full overflow-hidden bg-paper">
-        <img
-          src={visit.cover}
-          alt={`${visit.university} ${visit.eventName}`}
-          loading="lazy"
-          decoding="async"
-          style={visit.coverPosition ? { objectPosition: visit.coverPosition } : undefined}
-          className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-        />
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(0,0,0,0)_55%,rgba(0,0,0,0.38))]"
-        />
-        <span className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 rounded-full bg-black/55 px-3 py-1 text-[11px] font-medium text-white backdrop-blur-sm">
-          <Images className="h-3.5 w-3.5" aria-hidden="true" />
-          <span className="font-latin">{photoCount}</span> 张
-        </span>
-      </div>
-
-      {/* Card body */}
-      <div className="relative flex flex-1 flex-col overflow-hidden p-6 sm:p-7">
-        {/* Corner 回纹 motif reusing the site's nested L-bar SVG */}
-        <svg
-          aria-hidden="true"
-          xmlns="http://www.w3.org/2000/svg"
-          width="44"
-          height="44"
-          viewBox="0 0 44 44"
-          className="pointer-events-none absolute bottom-0 right-0 text-umred opacity-[0.12] transition-opacity duration-300 group-hover:opacity-[0.24]"
-        >
-          <rect x="0" y="41" width="44" height="3" fill="currentColor" />
-          <rect x="41" y="0" width="3" height="44" fill="currentColor" />
-          <rect x="0" y="32" width="35" height="3" fill="currentColor" fillOpacity="0.55" />
-          <rect x="32" y="0" width="3" height="35" fill="currentColor" fillOpacity="0.55" />
-          <rect x="0" y="24" width="26" height="2" fill="currentColor" fillOpacity="0.30" />
-          <rect x="24" y="0" width="2" height="26" fill="currentColor" fillOpacity="0.30" />
-        </svg>
-
-        <p className="relative font-latin text-[11px] font-semibold uppercase tracking-widest2 text-umred">
-          {visit.university}
-        </p>
-        <h3 className="relative mt-2 text-xl font-semibold leading-snug tracking-[-0.02em] text-ink">
-          {visit.eventName}
-        </h3>
-        {dateLabel && (
-          <p className="relative mt-2 inline-flex items-center gap-1.5 text-xs font-medium text-black/60">
-            <CalendarDays className="h-3.5 w-3.5 opacity-70" aria-hidden="true" />
-            <span>{dateLabel}</span>
+    <section className="mt-14 first:mt-12">
+      <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2">
+        <div>
+          <p className="font-latin text-[11px] font-semibold uppercase tracking-widest3 text-umred/70">
+            {visit.university}
           </p>
-        )}
-        {visit.caption && (
-          <p className="relative mt-3 text-sm leading-[1.75] text-black/60">
-            {visit.caption}
-          </p>
-        )}
-
-        <div className="relative mt-auto pt-5">
-          <div className="h-px w-full bg-black/[0.06] transition-colors duration-300 group-hover:bg-umred/20" />
-          <div className="mt-4 flex items-center gap-1.5">
-            <span className="text-sm font-medium text-umred opacity-100 transition-[transform,opacity] duration-300 group-hover:translate-y-0 group-hover:opacity-100 [@media(hover:hover)_and_(pointer:fine)]:translate-y-1 [@media(hover:hover)_and_(pointer:fine)]:opacity-0">
-              查看相册
-            </span>
-            <ArrowUpRight className="h-4 w-4 text-umred opacity-100 transition-[transform,opacity] duration-300 group-hover:translate-y-0 group-hover:opacity-100 [@media(hover:hover)_and_(pointer:fine)]:translate-y-1 [@media(hover:hover)_and_(pointer:fine)]:opacity-0" />
-          </div>
+          <h3 className="mt-2 text-2xl font-semibold leading-tight tracking-[-0.03em] text-ink sm:text-3xl">
+            {visit.eventName}
+          </h3>
         </div>
+        {dateLabel && (
+          <span className="inline-flex items-center gap-1.5 rounded-full border border-black/10 bg-white px-3.5 py-1.5 text-xs font-medium text-black/65 shadow-sm">
+            <CalendarDays className="h-3.5 w-3.5 opacity-65" aria-hidden="true" />
+            {dateLabel}
+          </span>
+        )}
       </div>
-    </motion.button>
+
+      {visit.caption && (
+        <p className="mt-3 max-w-3xl text-base leading-[1.8] text-black/65">
+          {visit.caption}
+        </p>
+      )}
+
+      {/* Organized 3-column bento grid matching 七小组 / GalleryLightbox */}
+      <div className="mt-6 grid auto-rows-[190px] gap-4 md:grid-flow-row-dense md:grid-cols-3 md:auto-rows-[230px]">
+        {visit.photos.map((photo, index) => {
+          const video = isVideo(photo.src);
+          return (
+            <motion.button
+              key={`${photo.src}-${index}`}
+              type="button"
+              whileHover={{ y: -6, scale: 1.015 }}
+              transition={{ duration: 0.28, ease: 'easeOut' }}
+              onClick={(e) => {
+                e.currentTarget.focus({ preventScroll: true });
+                onOpenPhoto(visit, index);
+              }}
+              className={`group relative overflow-hidden rounded-[28px] sm:rounded-[32px] ${photo.span ?? ''} border border-black/[0.06] bg-black text-left shadow-soft focus-visible:ring-2 focus-visible:ring-umred focus-visible:ring-offset-2`}
+            >
+              {video ? (
+                <video
+                  src={photo.src}
+                  muted
+                  playsInline
+                  preload="metadata"
+                  className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
+                />
+              ) : (
+                <img
+                  src={photo.src}
+                  alt={photo.alt || `${visit.university} ${visit.eventName}`}
+                  loading="lazy"
+                  decoding="async"
+                  className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
+                />
+              )}
+              <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(0,0,0,0.04),rgba(0,0,0,0.52))]" />
+              <div className="relative flex h-full flex-col justify-between p-5 text-white sm:p-6">
+                <div className="flex items-center justify-between text-sm text-white/75">
+                  <span className="rounded-full bg-white/15 px-3 py-1 text-xs font-medium backdrop-blur-sm">
+                    {photo.category || visit.university}
+                  </span>
+                  {video ? (
+                    <Play className="h-4 w-4 opacity-80 transition duration-300 group-hover:opacity-100" />
+                  ) : (
+                    <Expand className="h-4 w-4 opacity-70 transition duration-300 group-hover:opacity-100" />
+                  )}
+                </div>
+                <div>
+                  <p className="font-latin text-[10px] uppercase tracking-widest3 text-white/60">
+                    {visit.university}
+                  </p>
+                  <h4 className="mt-1.5 text-lg font-semibold tracking-[-0.03em] sm:mt-2 sm:text-2xl">
+                    {photo.alt || visit.eventName}
+                  </h4>
+                </div>
+              </div>
+            </motion.button>
+          );
+        })}
+      </div>
+    </section>
   );
 }
 
 export function ExternalVisitsSection() {
-  const [activeVisit, setActiveVisit] = useState(null);
+  const [modalState, setModalState] = useState(null);
 
   if (externalVisits.length === 0) return null;
 
@@ -326,27 +298,25 @@ export function ExternalVisitsSection() {
         <SectionHeading
           eyebrow="外务交流"
           title="外务有爱"
-          description="记录马来亚大学华文学会走访友校、交流互动的点滴。点击任意卡片，浏览该次行程的相册。"
+          description="记录马来亚大学华文学会走访友校、交流互动的点滴。按活动分类浏览，点击任意照片可查看大图。"
         />
 
-        <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {externalVisits.map((visit, index) => (
-            <VisitCard
-              key={visit.id}
-              visit={visit}
-              index={index}
-              onOpen={setActiveVisit}
-            />
-          ))}
-        </div>
+        {externalVisits.map((visit) => (
+          <VisitSection
+            key={visit.id}
+            visit={visit}
+            onOpenPhoto={(v, index) => setModalState({ visit: v, index })}
+          />
+        ))}
       </div>
 
       <AnimatePresence>
-        {activeVisit && (
-          <VisitAlbumModal
-            key={activeVisit.id}
-            visit={activeVisit}
-            onClose={() => setActiveVisit(null)}
+        {modalState && (
+          <VisitMediaModal
+            key={`${modalState.visit.id}-${modalState.index}`}
+            visit={modalState.visit}
+            initialIndex={modalState.index}
+            onClose={() => setModalState(null)}
           />
         )}
       </AnimatePresence>
